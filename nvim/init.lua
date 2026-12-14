@@ -65,13 +65,13 @@ vim.api.nvim_set_keymap("n", "<leader>tmn", ":+tabmove<CR>", { noremap = true })
 
 
 -- Colorscheme
-vim.cmd("colorscheme cyberdream")
+vim.cmd("colorscheme gruvbox-material")
 
 
 -- Configs/Setups incase i can't get the opts workaround to work(WILL HAPPEN) 
 
 require('lualine').setup{
-	options = { theme = 'ayu_dark'}
+	options = { theme = 'gruvbox-material'}
 }
 
 

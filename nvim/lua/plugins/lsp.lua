@@ -14,7 +14,7 @@ return{
 	{
 		"mason-org/mason-lspconfig.nvim",
 		opts = {
-			ensure_installed = { "lua_ls", "clangd", "jdtls", "pyright", "html", "ts_ls", "cssls"},
+			ensure_installed = { "lua_ls", "clangd", "jdtls", "pyright", "html", "ts_ls", "cssls", "nil_ls"},
 			automatic_enable = true,
 		},
 		dependencies = {
@@ -46,6 +46,9 @@ return{
 				capabilities = capabilities
 			})
 			vim.lsp.config('cssls',{
+				capabilities = capabilities
+			})
+			vim.lsp.config('nil_ls',{
 				capabilities = capabilities
 			})
 		end,
